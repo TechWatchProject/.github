@@ -64,7 +64,7 @@ permissions:
 
 jobs:
   cross-reference:
-    runs-on: ubuntu-latest
+    runs-on: [self-hosted, twp-linux-x64]  # runs and bills in the private caller; Dell only (twp lint-runners)
     if: github.event.issue != null
     concurrency:
       group: cross-reference-${{ github.repository }}-${{ github.event.issue.number }}-${{ inputs.target_repo }}
