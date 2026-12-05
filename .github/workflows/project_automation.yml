@@ -12,7 +12,7 @@ permissions:
 
 jobs:
   sync:
-    runs-on: ubuntu-latest
+    runs-on: [self-hosted, twp-linux-x64]  # runs and bills in the private caller; Dell only (twp lint-runners)
     if: >-
       vars.PROJECT_NUMBER != '' &&
       vars.PROJECT_OWNER != ''

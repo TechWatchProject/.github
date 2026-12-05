@@ -39,7 +39,7 @@ permissions:
 
 jobs:
   mirror:
-    runs-on: ubuntu-latest
+    runs-on: [self-hosted, twp-linux-x64]  # runs and bills in the private caller; Dell only (twp lint-runners)
     if: github.event.issue != null
     steps:
       - name: Generate GitHub App token
